@@ -41,6 +41,13 @@ const airlines = {
         "rank_info": "Block Time",
         "sortName": "New Zealand"
     },
+    "2019": {
+        "callsigns": [],
+        "last_pirep_start": "2026-12-01 11:51:00",
+        "name": "Cathay Pacific Virtual",
+        "rank_info": "Block Time",
+        "sortName": "Cathay Pacific Virtual"
+    },
     "2069": {
         "callsigns": [],
         "last_pirep_start": "2026-10-29 12:45:00",
@@ -193,6 +200,13 @@ const airlines = {
         "name": "Frontier",
         "rank_info": "Block Time",
         "sortName": "Frontier"
+    },
+    "7529": {
+        "callsigns": [],
+        "last_pirep_start": "2026-12-01 09:12:00",
+        "name": "ANA Group",
+        "rank_info": "Block Time",
+        "sortName": "ANA Group"
     },
     "8": {
         "callsigns": [],
