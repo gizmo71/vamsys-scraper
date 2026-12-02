@@ -82,7 +82,7 @@ const airlines = {
     },
     "3": {
         "callsigns": [],
-        "last_pirep_start": "2026-10-06 12:34:00",
+        "last_pirep_start": "2026-12-02 12:52:00",
         "name": "Ryanair",
         "rank_info": "Air Time",
         "sortName": "Ryanair"
@@ -100,7 +100,7 @@ const airlines = {
     },
     "3180": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-29 13:08:00",
+        "last_pirep_start": "2026-12-02 13:59:00",
         "name": "Gulf Skies",
         "rank_info": "Block Time",
         "sortName": "Gulf Skies"
