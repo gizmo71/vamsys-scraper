@@ -6,13 +6,6 @@ const airlines = {
         "rank_info": "Block Time",
         "sortName": "EasyJet"
     },
-    "1005": {
-        "callsigns": [],
-        "last_pirep_start": "2026-10-05 08:48:00",
-        "name": "All Nippon",
-        "rank_info": "Air Time",
-        "sortName": "Nippon"
-    },
     "1033": {
         "callsigns": [],
         "last_pirep_start": "2026-11-23 13:37:00",
@@ -161,7 +154,7 @@ const airlines = {
     },
     "550": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-01 09:04:00",
+        "last_pirep_start": "2026-12-03 11:30:00",
         "name": "SAS",
         "rank_info": "Block Time",
         "sortName": "SAS"
