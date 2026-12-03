@@ -196,7 +196,7 @@ const airlines = {
     },
     "7529": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-01 09:12:00",
+        "last_pirep_start": "2026-12-03 09:17:00",
         "name": "ANA Group",
         "rank_info": "Block Time",
         "sortName": "ANA Group"
