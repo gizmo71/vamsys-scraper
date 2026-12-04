@@ -118,7 +118,7 @@ const airlines = {
     },
     "4262": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-19 10:41:00",
+        "last_pirep_start": "2026-12-04 09:23:00",
         "name": "Lion Group",
         "rank_info": "Air Time",
         "sortName": "Lion Group"
