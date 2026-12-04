@@ -75,7 +75,7 @@ const airlines = {
     },
     "3": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-02 12:52:00",
+        "last_pirep_start": "2026-12-04 14:27:00",
         "name": "Ryanair",
         "rank_info": "Air Time",
         "sortName": "Ryanair"
