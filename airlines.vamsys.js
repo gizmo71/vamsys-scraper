@@ -225,5 +225,12 @@ const airlines = {
             "target_date": "2027-03-08T11:50:00"
         },
         "sortName": "Eurowings"
+    },
+    "924": {
+        "callsigns": [],
+        "last_pirep_start": "2026-12-05 09:14:00",
+        "name": "Brussels Airlines",
+        "rank_info": "Air Time",
+        "sortName": "Brussels Airlines"
     }
 };
