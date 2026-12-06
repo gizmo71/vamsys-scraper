@@ -36,10 +36,10 @@ const airlines = {
     },
     "2019": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-01 11:51:00",
-        "name": "Cathay Pacific Virtual",
+        "last_pirep_start": "2026-12-06 09:34:00",
+        "name": "Cathay Pacific",
         "rank_info": "Block Time",
-        "sortName": "Cathay Pacific Virtual"
+        "sortName": "Cathay Pacific"
     },
     "2069": {
         "callsigns": [],
