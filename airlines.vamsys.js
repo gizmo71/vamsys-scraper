@@ -15,7 +15,7 @@ const airlines = {
     },
     "13": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-06 09:10:00",
+        "last_pirep_start": "2026-12-06 11:02:00",
         "name": "vTCXgroup",
         "rank_info": "Block Time",
         "sortName": "Thomas Cook"
@@ -175,7 +175,7 @@ const airlines = {
     },
     "7069": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-19 09:29:00",
+        "last_pirep_start": "2026-12-04 15:27:00",
         "name": "Qantas",
         "rank_info": "Block Time",
         "sortName": "Qantas"
@@ -228,7 +228,7 @@ const airlines = {
     },
     "924": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-05 09:14:00",
+        "last_pirep_start": "2026-12-06 12:08:00",
         "name": "Brussels Airlines",
         "rank_info": "Air Time",
         "sortName": "Brussels Airlines"
