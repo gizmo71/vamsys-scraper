@@ -65,7 +65,7 @@ const airlines = {
     },
     "227": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-01 13:31:00",
+        "last_pirep_start": "2026-12-07 15:13:00",
         "name": "Oryx (Qatar)",
         "rank_info": "Air Time",
         "sortName": "Qatar"
