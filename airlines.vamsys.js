@@ -52,6 +52,17 @@ const airlines = {
         },
         "sortName": "Latam"
     },
+    "2174": {
+        "callsigns": [],
+        "last_pirep_start": "2026-12-07 11:44:00",
+        "name": "vQNTS",
+        "rank_info": "Block Time",
+        "requirements": {
+            "details": "1 PIREP(s) required over 365 days",
+            "target_date": "2027-12-07T11:44:00"
+        },
+        "sortName": "vQNTS"
+    },
     "227": {
         "callsigns": [],
         "last_pirep_start": "2026-12-01 13:31:00",
