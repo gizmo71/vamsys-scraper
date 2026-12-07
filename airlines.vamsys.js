@@ -55,13 +55,13 @@ const airlines = {
     "2174": {
         "callsigns": [],
         "last_pirep_start": "2026-12-07 11:44:00",
-        "name": "vQNTS",
+        "name": "Qantas",
         "rank_info": "Block Time",
         "requirements": {
             "details": "1 PIREP(s) required over 365 days",
             "target_date": "2027-12-07T11:44:00"
         },
-        "sortName": "vQNTS"
+        "sortName": "Qantas"
     },
     "227": {
         "callsigns": [],
@@ -187,9 +187,9 @@ const airlines = {
     "7069": {
         "callsigns": [],
         "last_pirep_start": "2026-12-04 15:27:00",
-        "name": "Qantas",
+        "name": "Qantas (old)",
         "rank_info": "Block Time",
-        "sortName": "Qantas"
+        "sortName": "Qantas (old)"
     },
     "7452": {
         "callsigns": [],
