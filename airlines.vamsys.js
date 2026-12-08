@@ -184,13 +184,6 @@ const airlines = {
         "rank_info": "Block Time",
         "sortName": "IndiGo"
     },
-    "7069": {
-        "callsigns": [],
-        "last_pirep_start": "2026-12-04 15:27:00",
-        "name": "Qantas (old)",
-        "rank_info": "Block Time",
-        "sortName": "Qantas (old)"
-    },
     "7452": {
         "callsigns": [],
         "last_pirep_start": "2026-11-20 15:42:00",
