@@ -184,6 +184,13 @@ const airlines = {
         "rank_info": "Block Time",
         "sortName": "IndiGo"
     },
+    "7342": {
+        "callsigns": [],
+        "last_pirep_start": "2026-12-09 10:16:00",
+        "name": "Japan Airlines",
+        "rank_info": "Air Time",
+        "sortName": "Japan Airlines"
+    },
     "7452": {
         "callsigns": [],
         "last_pirep_start": "2026-11-20 15:42:00",
