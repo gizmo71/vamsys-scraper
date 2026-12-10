@@ -214,7 +214,7 @@ const airlines = {
     },
     "8": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-10 14:49:00",
+        "last_pirep_start": "2026-12-10 09:31:00",
         "name": "Air France-KLM",
         "rank_info": "Block Time",
         "sortName": "France-KLM"
