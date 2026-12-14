@@ -34,6 +34,17 @@ const airlines = {
         "rank_info": "Block Time",
         "sortName": "New Zealand"
     },
+    "18": {
+        "callsigns": [],
+        "last_pirep_start": "2026-12-14 15:29:00",
+        "name": "Austrian",
+        "rank_info": "Block Time",
+        "requirements": {
+            "details": "1 PIREP(s) required over 60 days",
+            "target_date": "2027-02-12T15:29:00"
+        },
+        "sortName": "Austrian"
+    },
     "2019": {
         "callsigns": [],
         "last_pirep_start": "2026-12-06 09:34:00",
