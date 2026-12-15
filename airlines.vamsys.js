@@ -8,7 +8,7 @@ const airlines = {
     },
     "1033": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-23 13:37:00",
+        "last_pirep_start": "2026-12-15 14:15:00",
         "name": "Delta",
         "rank_info": "Air Time",
         "sortName": "Delta"
