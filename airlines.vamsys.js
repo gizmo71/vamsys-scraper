@@ -29,7 +29,7 @@ const airlines = {
     },
     "1642": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-14 09:43:00",
+        "last_pirep_start": "2026-12-17 12:43:00",
         "name": "Air New Zealand",
         "rank_info": "Block Time",
         "sortName": "New Zealand"
