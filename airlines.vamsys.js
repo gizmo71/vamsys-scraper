@@ -1,7 +1,7 @@
 const airlines = {
     "1": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-28 11:49:00",
+        "last_pirep_start": "2026-12-17 14:11:00",
         "name": "EasyJet",
         "rank_info": "Block Time",
         "sortName": "EasyJet"
@@ -90,7 +90,7 @@ const airlines = {
     },
     "2860": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-27 16:13:00",
+        "last_pirep_start": "2026-12-17 15:41:00",
         "name": "United",
         "rank_info": "Block Time",
         "sortName": "United"
