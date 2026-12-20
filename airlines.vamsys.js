@@ -147,7 +147,7 @@ const airlines = {
     },
     "4263": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-09 12:24:00",
+        "last_pirep_start": "2026-12-20 11:40:00",
         "name": "Pakistan",
         "rank_info": "Air Time",
         "sortName": "Pakistan"
@@ -197,7 +197,7 @@ const airlines = {
     },
     "7342": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-09 10:16:00",
+        "last_pirep_start": "2026-12-20 09:38:00",
         "name": "Japan Airlines",
         "rank_info": "Air Time",
         "sortName": "Japan Airlines"
