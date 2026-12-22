@@ -183,7 +183,7 @@ const airlines = {
     },
     "64": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-27 08:49:00",
+        "last_pirep_start": "2026-12-22 10:50:00",
         "name": "Lufthansa",
         "rank_info": "Block Time",
         "sortName": "Lufthansa"
