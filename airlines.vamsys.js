@@ -129,12 +129,12 @@ const airlines = {
     },
     "356": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-20 13:26:00",
+        "last_pirep_start": "2026-12-22 09:10:00",
         "name": "Dan Air",
         "rank_info": "Air Time",
         "requirements": {
             "details": "1 PIREP(s) required over 365 days",
-            "target_date": "2027-12-20T13:26:00"
+            "target_date": "2027-12-22T09:10:00"
         },
         "sortName": "Dan Air"
     },
@@ -218,7 +218,7 @@ const airlines = {
     },
     "7529": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-03 09:17:00",
+        "last_pirep_start": "2026-12-21 12:25:00",
         "name": "ANA Group",
         "rank_info": "Block Time",
         "sortName": "ANA Group"
