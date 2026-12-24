@@ -81,6 +81,17 @@ const airlines = {
         "rank_info": "Air Time",
         "sortName": "Qatar"
     },
+    "2616": {
+        "callsigns": [],
+        "last_pirep_start": "2026-12-24 14:26:00",
+        "name": "vDLH Group",
+        "rank_info": "Block Time",
+        "requirements": {
+            "details": "1 PIREP(s) required over 60 days",
+            "target_date": "2027-02-22T14:26:00"
+        },
+        "sortName": "Lufthansa Group"
+    },
     "265": {
         "callsigns": [],
         "last_pirep_start": "2026-11-27 14:24:00",
@@ -122,7 +133,7 @@ const airlines = {
     },
     "35": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-03 13:08:00",
+        "last_pirep_start": "2026-12-23 14:47:00",
         "name": "British Airways",
         "rank_info": "Block Time",
         "sortName": "British Airways"
@@ -184,9 +195,9 @@ const airlines = {
     "64": {
         "callsigns": [],
         "last_pirep_start": "2026-12-22 10:50:00",
-        "name": "Lufthansa",
+        "name": "Lufthansa/Discovery",
         "rank_info": "Block Time",
-        "sortName": "Lufthansa"
+        "sortName": "Lufthansa/Discovery"
     },
     "706": {
         "callsigns": [],
