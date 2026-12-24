@@ -140,7 +140,7 @@ const airlines = {
     },
     "4262": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-04 09:23:00",
+        "last_pirep_start": "2026-12-24 10:13:00",
         "name": "Lion Group",
         "rank_info": "Air Time",
         "sortName": "Lion Group"
@@ -154,12 +154,12 @@ const airlines = {
     },
     "500": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-22 09:34:00",
+        "last_pirep_start": "2026-12-24 11:10:00",
         "name": "Titan",
         "rank_info": "Block Time",
         "requirements": {
             "details": "1 PIREP(s) required over 360 days",
-            "target_date": "2027-11-17T09:34:00"
+            "target_date": "2027-12-19T11:10:00"
         },
         "sortName": "Titan"
     },
