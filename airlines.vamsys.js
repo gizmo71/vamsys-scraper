@@ -1,7 +1,7 @@
 const airlines = {
     "1": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-18 16:43:00",
+        "last_pirep_start": "2026-12-27 14:24:00",
         "name": "EasyJet",
         "rank_info": "Block Time",
         "sortName": "EasyJet"
@@ -65,12 +65,12 @@ const airlines = {
     },
     "2174": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-15 09:09:00",
+        "last_pirep_start": "2026-12-27 15:10:00",
         "name": "Qantas",
         "rank_info": "Block Time",
         "requirements": {
             "details": "1 PIREP(s) required over 365 days",
-            "target_date": "2027-12-15T09:09:00"
+            "target_date": "2027-12-27T15:10:00"
         },
         "sortName": "Qantas"
     },
