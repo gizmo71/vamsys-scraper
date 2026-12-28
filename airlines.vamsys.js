@@ -101,7 +101,7 @@ const airlines = {
     },
     "2860": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-17 15:41:00",
+        "last_pirep_start": "2026-12-28 16:00:00",
         "name": "United",
         "rank_info": "Block Time",
         "sortName": "United"
@@ -229,7 +229,7 @@ const airlines = {
     },
     "7529": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-21 12:25:00",
+        "last_pirep_start": "2026-12-28 09:10:00",
         "name": "ANA Group",
         "rank_info": "Block Time",
         "sortName": "ANA Group"
