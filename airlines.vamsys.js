@@ -222,7 +222,7 @@ const airlines = {
     },
     "7453": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-15 15:47:00",
+        "last_pirep_start": "2026-12-29 15:47:00",
         "name": "Frontier",
         "rank_info": "Block Time",
         "sortName": "Frontier"
