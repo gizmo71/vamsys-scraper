@@ -1,7 +1,7 @@
 const airlines = {
     "1": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-27 14:24:00",
+        "last_pirep_start": "2026-12-30 16:33:00",
         "name": "EasyJet",
         "rank_info": "Block Time",
         "sortName": "EasyJet"
