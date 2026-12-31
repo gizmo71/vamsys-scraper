@@ -250,12 +250,12 @@ const airlines = {
     },
     "9": {
         "callsigns": [],
-        "last_pirep_start": "2026-09-09 11:50:00",
+        "last_pirep_start": "2026-12-31 09:47:00",
         "name": "Eurowings",
         "rank_info": "Air Time",
         "requirements": {
             "details": "1 PIREP(s) required over 180 days",
-            "target_date": "2027-03-08T11:50:00"
+            "target_date": "2027-06-29T09:47:00"
         },
         "sortName": "Eurowings"
     },
