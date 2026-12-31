@@ -140,12 +140,12 @@ const airlines = {
     },
     "356": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-29 10:52:00",
+        "last_pirep_start": "2026-12-31 15:52:00",
         "name": "Dan Air",
         "rank_info": "Air Time",
         "requirements": {
             "details": "1 PIREP(s) required over 365 days",
-            "target_date": "2027-12-29T10:52:00"
+            "target_date": "2027-12-31T15:52:00"
         },
         "sortName": "Dan Air"
     },
