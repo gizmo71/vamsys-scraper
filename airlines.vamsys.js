@@ -54,12 +54,12 @@ const airlines = {
     },
     "2069": {
         "callsigns": [],
-        "last_pirep_start": "2026-10-29 12:45:00",
+        "last_pirep_start": "2026-12-31 12:34:00",
         "name": "Latam",
         "rank_info": "Block Time",
         "requirements": {
             "details": "1 PIREP(s) required over 120 days",
-            "target_date": "2027-02-26T12:45:00"
+            "target_date": "2027-04-30T12:34:00"
         },
         "sortName": "Latam"
     },
@@ -158,7 +158,7 @@ const airlines = {
     },
     "4263": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-20 11:40:00",
+        "last_pirep_start": "2026-12-31 11:00:00",
         "name": "Pakistan",
         "rank_info": "Air Time",
         "sortName": "Pakistan"
