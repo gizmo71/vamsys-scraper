@@ -108,7 +108,7 @@ const airlines = {
     },
     "3": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-23 13:08:00",
+        "last_pirep_start": "2027-01-01 09:48:00",
         "name": "Ryanair",
         "rank_info": "Air Time",
         "sortName": "Ryanair"
@@ -140,12 +140,12 @@ const airlines = {
     },
     "356": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-31 15:52:00",
+        "last_pirep_start": "2027-01-01 10:30:00",
         "name": "Dan Air",
         "rank_info": "Air Time",
         "requirements": {
             "details": "1 PIREP(s) required over 365 days",
-            "target_date": "2027-12-31T15:52:00"
+            "target_date": "2028-01-01T10:30:00"
         },
         "sortName": "Dan Air"
     },
