@@ -115,12 +115,12 @@ const airlines = {
     },
     "30": {
         "callsigns": [],
-        "last_pirep_start": "2026-11-24 13:18:00",
+        "last_pirep_start": "2027-01-02 14:26:00",
         "name": "Aer Lingus",
         "rank_info": "Air Time",
         "requirements": {
             "details": "1 PIREP(s) required over 60 days",
-            "target_date": "2027-01-23T13:18:00"
+            "target_date": "2027-03-03T14:26:00"
         },
         "sortName": "Lingus"
     },
@@ -187,7 +187,7 @@ const airlines = {
     },
     "550": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-03 11:30:00",
+        "last_pirep_start": "2027-01-02 12:56:00",
         "name": "SAS",
         "rank_info": "Block Time",
         "sortName": "SAS"
@@ -261,7 +261,7 @@ const airlines = {
     },
     "924": {
         "callsigns": [],
-        "last_pirep_start": "2026-12-06 12:08:00",
+        "last_pirep_start": "2027-01-02 11:28:00",
         "name": "Brussels Airlines",
         "rank_info": "Air Time",
         "sortName": "Brussels Airlines"
